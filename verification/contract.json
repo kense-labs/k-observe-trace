@@ -1,0 +1,8 @@
+{
+  "scope": "单条嵌套调用链，最多 128 个 span。检查父子结束顺序、单调时间和重复结束。",
+  "domain": "2 层调用链中 4 种编号与 0 到 7 的结束时刻。",
+  "mutant": [
+    "    if i < 0 || i >= t.n || i != t.active || now < t.clock { return false; }",
+    "    if i < 0 || i >= t.n || i == t.active || now < t.clock { return false; }"
+  ]
+}
